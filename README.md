@@ -1,4 +1,3 @@
-
 # 🛍️ Customer Segmentation Using K-Means Clustering
 
 ## 📌 Overview
@@ -55,16 +54,17 @@ python customer_segmentation.py
 
 ```text
 CUSTOMER_SEGMENTATION/
+
 │
-│── graphs/
+├── graphs/
 │   ├── elbow_method.png
 │   └── customer_segmentation.png
 │
-│── Mall_Customers.csv
+├── Mall_Customers.csv
 │
-│── customer_segmentation.py
+├── customer_segmentation.py
 │
-│── README.md
+├── README.md
 │
 └── requirements.txt
 ```
@@ -127,7 +127,6 @@ Silhouette Score: 0.554
 | 3       | 88.20              | 17.11          |
 | 4       | 26.30              | 20.91          |
 
-
 ---
 
 ## 💡 Insights
@@ -149,3 +148,4 @@ Silhouette Score: 0.554
 ---
 
 ⭐ Developed by Sravya Boyina as part of the SkillCraft Technology Internship
+
