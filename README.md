@@ -127,17 +127,6 @@ Silhouette Score: 0.554
 | 3       | 88.20              | 17.11          |
 | 4       | 26.30              | 20.91          |
 
----
-
-## 📸 Project Output
-
-### Elbow Method
-
-![Elbow Method](graphs/elbow_method.png)
-
-### Customer Segmentation
-
-![Customer Segmentation](graphs/customer_segmentation.png)
 
 ---
 
